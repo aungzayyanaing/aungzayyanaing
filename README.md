@@ -69,29 +69,27 @@ My library is growing from **13,800+ books toward 100,000**.
 
 ## Featured Projects
 
-<div align="center">
-
-[![KyatScope](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=kyatscope&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/kyatscope)
-[![telegram-bot-starter](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=telegram-bot-starter&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/telegram-bot-starter)
-
-[![Seller OS](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=seller-os&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/seller-os)
-[![Red Octopus AI](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=red-octopus-ai&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/red-octopus-ai)
-
-[![Thomas Digital Shop](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=Thomas-Digital-Shop&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/Thomas-Digital-Shop)
-[![laravel-task-board](https://github-readme-stats.vercel.app/api/pin/?username=aungzayyanaing&repo=laravel-task-board&title_color=FFC400&icon_color=FFFFFF&text_color=9CA3AF&bg_color=0D0D0D&border_color=333333)](https://github.com/aungzayyanaing/laravel-task-board)
-
-</div>
+| Project | Stars |
+|---|---|
+| [KyatScope](https://github.com/aungzayyanaing/kyatscope) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/kyatscope?style=flat-square&color=111111) |
+| [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/telegram-bot-starter?style=flat-square&color=111111) |
+| [Seller OS](https://github.com/aungzayyanaing/seller-os) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/seller-os?style=flat-square&color=111111) |
+| [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/red-octopus-ai?style=flat-square&color=111111) |
+| [Thomas Digital Shop](https://github.com/aungzayyanaing/Thomas-Digital-Shop) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/Thomas-Digital-Shop?style=flat-square&color=111111) |
+| [laravel-task-board](https://github.com/aungzayyanaing/laravel-task-board) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/laravel-task-board?style=flat-square&color=111111) |
 
 ## GitHub Stats
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=aungzayyanaing&show_icons=true&title_color=FFC400&icon_color=FFFFFF&text_color=E5E7EB&bg_color=0D0D0D&border_color=333333)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aungzayyanaing&layout=compact&title_color=FFC400&text_color=E5E7EB&bg_color=0D0D0D&border_color=333333)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aungzayyanaing&theme=github_dark)
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aungzayyanaing&theme=github_dark)
+
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aungzayyanaing&theme=github_dark)
+![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aungzayyanaing&theme=github_dark)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=aungzayyanaing&background=0D0D0D&ring=FFC400&fire=FFC400&currStreakLabel=9CA3AF&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=0D0D0D)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aungzayyanaing&bg_color=0D0D0D&color=FFFFFF&line=FFC400&point=FFC400&area=true&hide_border=true)
 
 </div>
 
