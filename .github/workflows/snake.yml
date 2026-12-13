@@ -16,16 +16,18 @@ jobs:
           if [ "$DAY" = "6" ] || [ "$DAY" = "7" ]; then
             echo "SNAKE_COLOR=%23ef4444" >> "$GITHUB_ENV"
             echo "SNAKE_DOTS=%2330363d,%237f1d1d,%23991b1b,%23dc2626,%23ef4444" >> "$GITHUB_ENV"
+            echo "SNAKE_DOTS_LIGHT=%23ebedf0,%237f1d1d,%23991b1b,%23dc2626,%23ef4444" >> "$GITHUB_ENV"
           else
             echo "SNAKE_COLOR=%233b82f6" >> "$GITHUB_ENV"
             echo "SNAKE_DOTS=%2330363d,%231e3a8a,%231d4ed8,%232563eb,%233b82f6" >> "$GITHUB_ENV"
+            echo "SNAKE_DOTS_LIGHT=%23ebedf0,%231e3a8a,%231d4ed8,%232563eb,%233b82f6" >> "$GITHUB_ENV"
           fi
       - name: Generate snake
         uses: Platane/snk@v3
         with:
           github_user_name: aungzayyanaing
           outputs: |
-            dist/github-snake.svg?color_snake=${{ env.SNAKE_COLOR }}&color_dots=${{ env.SNAKE_DOTS }}
+            dist/github-snake.svg?color_snake=${{ env.SNAKE_COLOR }}&color_dots=${{ env.SNAKE_DOTS_LIGHT }}
             dist/github-snake-dark.svg?color_snake=${{ env.SNAKE_COLOR }}&color_dots=${{ env.SNAKE_DOTS }}
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
