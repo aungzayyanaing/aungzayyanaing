@@ -8,9 +8,9 @@
 ![GitHub followers](https://img.shields.io/github/followers/aungzayyanaing?style=flat-square&color=0D1117&label=Followers)
 ![GitHub stars](https://img.shields.io/github/stars/aungzayyanaing?style=flat-square&color=0D1117&label=Stars)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aung--zay--ya--naing.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://aung-zay-ya-naing.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aung--zay--ya--naing.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://aung-zay-ya-naing.vercel.app/) (currently paused)
 [![Shop](https://img.shields.io/badge/Shop-Digital%20Product%20Myanmar-FFC400?style=for-the-badge&logo=telegram&logoColor=black)](https://digital-product-myanmar.netlify.app/)
-[![Library](https://img.shields.io/badge/Library-The%20Quiet%20Zone-0D1117?style=for-the-badge&logo=bookstack&logoColor=white)](https://quiet-zone-library.vercel.app/)
+[![Library](https://img.shields.io/badge/Library-The%20Quiet%20Zone-0D1117?style=for-the-badge&logo=bookstack&logoColor=white)](https://quiet-zone-library.vercel.app/) (currently paused)
 
 </div>
 
@@ -45,7 +45,7 @@ My library is growing from **13,848 books toward 100,000**.
 | **Digital Product Myanmar** | AI tools, VPN, streaming & software subscriptions in Myanmar kyat | [Shop](https://digital-product-myanmar.netlify.app/) |
 | **MinNwe AI** | My own AI SaaS platform with Gemini tools on coin plans | — |
 | **Telegram Bots** | Shop-order bots with Mini Apps, job bots, sale-proof posters & AI companions | [@YaungHtwet_Bot](https://t.me/YaungHtwet_Bot) |
-| **The Quiet Zone Library** | A free book library, 13,848 books and growing toward 100,000 | [Website](https://quiet-zone-library.vercel.app/) · [Channel](https://t.me/TheQuietZoneLibrary) |
+| **The Quiet Zone Library** | A free book library, 13,848 books and growing toward 100,000 | [Website](https://quiet-zone-library.vercel.app/) (currently paused) · [Channel](https://t.me/TheQuietZoneLibrary) |
 | **Courses & Knowledge** | LinkedIn course (30 modules, 222 lessons) + daily business knowledge for entrepreneurs | [Channel](https://t.me/MarketingKnowledgeMyanmar) |
 
 ## Featured Projects
