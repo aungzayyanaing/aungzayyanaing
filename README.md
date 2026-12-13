@@ -76,7 +76,11 @@ My library is growing from **13,848 books toward 100,000**.
 
 ## Contribution Snake
 
-![github contribution grid snake animation](https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg">
+</picture>
 
 ## Connect With Me
 
