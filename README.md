@@ -91,7 +91,7 @@ My library is growing from **13,848 books toward 100,000**.
 <div align="center">
 
 [![Telegram](https://img.shields.io/badge/Telegram-@ThomasWayne2-0D1117?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Thomaswayne2)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aung%20Zay%20Ya%20Naing-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aung-zay-ya-naing-0016b33a7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aung%20Zay%20Ya%20Naing-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aung-zay-ya-naing-704ba7384)
 [![Facebook](https://img.shields.io/badge/Facebook-Aung%20Zay%20Ya%20Naing-0D1117?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1AWfFQ7VFk/)
 [![Instagram](https://img.shields.io/badge/Instagram-@aungzayyanaing_2-0D1117?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aungzayyanaing_2)
 [![Threads](https://img.shields.io/badge/Threads-@aungzayyanaing_2-0D1117?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@aungzayyanaing_2)
