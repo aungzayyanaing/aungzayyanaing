@@ -1,104 +1,65 @@
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=Aung%20Zay%20Ya%20Naing&fontSize=42&fontColor=FFFFFF&desc=Founder%20%7C%20Builder%20%7C%20Teacher&descSize=20&descAlignY=62&fontAlignY=38)
+# 👋 Hi, I'm Aung Zay Ya Naing
 
-<div align="center">
+**Founder · Builder · Teacher** — from Myanmar 🇲🇲
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFC400&background=0D1117&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile;Founder+of+Digital+Product+Myanmar;Building+Telegram+bots%2C+AI+tools+%26+online+shops;Mission:+500%2C000+MMK+a+month;Nothing+is+impossible.)](https://git.io/typing-svg)
+I build Telegram bots, AI tools and online shops, and teach practical courses.
+Founder of **Digital Product Myanmar**, **MinNwe AI** and **The Quiet Zone Library**.
 
-![Profile views](https://komarev.com/ghpvc/?username=aungzayyanaing&color=0D1117&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/aungzayyanaing?style=flat-square&color=0D1117&label=Followers)
-![GitHub stars](https://img.shields.io/github/stars/aungzayyanaing?style=flat-square&color=0D1117&label=Stars)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-aung--zay--ya--naing.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://aung-zay-ya-naing.vercel.app/) (currently paused)
-[![Shop](https://img.shields.io/badge/Shop-Digital%20Product%20Myanmar-FFC400?style=for-the-badge&logo=telegram&logoColor=black)](https://digital-product-myanmar.netlify.app/)
-[![Library](https://img.shields.io/badge/Library-The%20Quiet%20Zone-0D1117?style=for-the-badge&logo=bookstack&logoColor=white)](https://quiet-zone-library.vercel.app/) (currently paused)
-
-</div>
-
-## About Me
-
-**Entrepreneur from Myanmar**, building digital opportunities for Myanmar youth since **2024**.
-
-**Founder** of Digital Product Myanmar, MinNwe AI, and The Quiet Zone Library.
-
-I build **Telegram bots**, **AI tools**, **online shops**, and teach **practical courses**.
-
-My library is growing from **13,848 books toward 100,000**.
-
-> **Current Mission:** 500,000 MMK a month from digital products.
->
+> 🎯 Current mission: 500,000 MMK a month from digital products.
 > *"Nothing is impossible."*
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,php,laravel,html,css,tailwind" alt="Languages and frameworks" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,vercel,git,github,linux,vscode,telegram" alt="Tools and platforms" />
+</p>
 
-[![My Skills](https://skillicons.dev/icons?i=py,js,php,laravel,html,css,tailwind,supabase)](https://skillicons.dev)
+## ⭐ Featured Project
 
-[![My Skills](https://skillicons.dev/icons?i=vercel,firebase,git,github,linux,vscode,telegram,discord)](https://skillicons.dev)
+### 🎓 [School Projects Collection](https://github.com/aungzayyanaing/school-projects-collection)
 
-</div>
+10 complete school projects, each in a different language —
+Python · JavaScript · Java · C++ · C# · Go · Rust · PHP · Ruby · TypeScript.
+Clean, simple, and explained step by step in every folder.
 
-## What I Build
+## 🚀 What I Build
 
-| Venture | What it is | Link |
-|---|---|---|
-| **Digital Product Myanmar** | AI tools, VPN, streaming & software subscriptions in Myanmar kyat | [Shop](https://digital-product-myanmar.netlify.app/) |
-| **MinNwe AI** | My own AI SaaS platform with Gemini tools on coin plans | — |
-| **Telegram Bots** | Shop-order bots with Mini Apps, job bots, sale-proof posters & AI companions | [@YaungHtwet_Bot](https://t.me/YaungHtwet_Bot) |
-| **The Quiet Zone Library** | A free book library, 13,848 books and growing toward 100,000 | [Website](https://quiet-zone-library.vercel.app/) (currently paused) · [Channel](https://t.me/TheQuietZoneLibrary) |
-| **Courses & Knowledge** | LinkedIn course (30 modules, 222 lessons) + daily business knowledge for entrepreneurs | [Channel](https://t.me/MarketingKnowledgeMyanmar) |
-
-## Featured Projects
-
-| Project | Stars |
+| Venture | What it is |
 |---|---|
-| [KyatScope](https://github.com/aungzayyanaing/kyatscope) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/kyatscope?style=flat-square&color=0D1117) |
-| [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/telegram-bot-starter?style=flat-square&color=0D1117) |
-| [Seller OS](https://github.com/aungzayyanaing/seller-os) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/seller-os?style=flat-square&color=0D1117) |
-| [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/red-octopus-ai?style=flat-square&color=0D1117) |
-| [Thomas Digital Shop](https://github.com/aungzayyanaing/Thomas-Digital-Shop) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/Thomas-Digital-Shop?style=flat-square&color=0D1117) |
-| [laravel-task-board](https://github.com/aungzayyanaing/laravel-task-board) | ![Stars](https://img.shields.io/github/stars/aungzayyanaing/laravel-task-board?style=flat-square&color=0D1117) |
+| 🛒 **Digital Product Myanmar** | AI tools, VPN, streaming & software subscriptions in Myanmar kyat |
+| 🤖 **MinNwe AI** | My own AI SaaS platform with Gemini tools on coin plans |
+| 📚 **The Quiet Zone Library** | A free book library — 13,848 books, growing toward 100,000 |
+| 🎓 **Courses & Knowledge** | LinkedIn course (30 modules, 222 lessons) + daily business knowledge |
 
-## GitHub Stats
+## 📂 More Projects
 
-<div align="center">
+- 💱 [KyatScope](https://github.com/aungzayyanaing/kyatscope) — live USD/MMK exchange rates
+- 🤖 [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) — start a Telegram bot fast
+- 🐙 [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) — terminal AI assistant
+- 🛍️ [Seller OS](https://github.com/aungzayyanaing/seller-os) — tools for online sellers
 
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aungzayyanaing&theme=github_dark)
+## 📊 GitHub Stats
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aungzayyanaing&theme=github_dark)
+<p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aungzayyanaing&theme=github_dark" alt="GitHub stats" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=aungzayyanaing&background=0D1117&ring=FFC400&fire=FFC400&currStreakLabel=8B949E&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=0D1117" alt="GitHub streak" />
+</p>
 
-![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aungzayyanaing&theme=github_dark)
-![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aungzayyanaing&theme=github_dark)
+![Contribution snake](https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=aungzayyanaing&background=0D1117&ring=FFC400&fire=FFC400&currStreakLabel=8B949E&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=0D1117)
+## 🔗 Connect
 
-</div>
+- 🌐 Portfolio: [aung-zay-ya-naing.vercel.app](https://aung-zay-ya-naing.vercel.app/)
+- ✈️ Telegram: [@ThomasWayne2](https://t.me/Thomaswayne2)
+- 💼 LinkedIn: [Aung Zay Ya Naing](https://www.linkedin.com/in/aung-zay-ya-naing-704ba7384/)
+- 📸 Instagram: [@aungzayyanaing_2](https://www.instagram.com/aungzayyanaing_2)
+- 📧 Email: aungzayyanaing2@gmail.com
 
-## Contribution Snake
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg">
-</picture>
-
-## 3D Contribution Graph
-
-![3D contribution graph](https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output-3d/profile-red.svg)
-
-## Connect With Me
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-@ThomasWayne2-0D1117?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Thomaswayne2)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aung%20Zay%20Ya%20Naing-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aung-zay-ya-naing-704ba7384)
-[![Facebook](https://img.shields.io/badge/Facebook-Aung%20Zay%20Ya%20Naing-0D1117?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1AWfFQ7VFk/)
-[![Instagram](https://img.shields.io/badge/Instagram-@aungzayyanaing_2-0D1117?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aungzayyanaing_2)
-[![Threads](https://img.shields.io/badge/Threads-@aungzayyanaing_2-0D1117?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@aungzayyanaing_2)
-[![YouTube](https://img.shields.io/badge/YouTube-@AungZayYaNaing2-0D1117?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AungZayYaNaing2)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B95%209650023587-0D1117?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/959650023587)
-[![Email](https://img.shields.io/badge/Email-aungzayyanaing2@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aungzayyanaing2@gmail.com)
-
-</div>
-
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=110&section=footer&text=Thanks%20for%20stopping%20by&fontSize=26&fontColor=FFFFFF)
+⭐ Thanks for stopping by!
