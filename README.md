@@ -14,7 +14,7 @@ Founder of **Digital Product Myanmar**, **MinNwe AI** and **The Quiet Zone Libra
   <img src="https://skillicons.dev/icons?i=py,js,ts,php,laravel,html,css,tailwind" alt="Languages and frameworks" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=supabase,firebase,vercel,git,github,linux,vscode,telegram" alt="Tools and platforms" />
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,vercel,git,github,linux,vscode" alt="Tools and platforms" /> <img src="https://cdn.simpleicons.org/telegram" height="48" alt="Telegram" />
 </p>
 
 ## ⭐ Featured Project
