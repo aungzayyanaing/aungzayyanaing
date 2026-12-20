@@ -50,7 +50,7 @@ Clean, simple, and explained step by step in every folder.
   <img src="https://streak-stats.demolab.com?user=aungzayyanaing&background=0D1117&ring=FFC400&fire=FFC400&currStreakLabel=8B949E&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=0D1117" alt="GitHub streak" />
 </p>
 
-![Contribution snake](https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg" /><img alt="Contribution snake" src="https://raw.githubusercontent.com/aungzayyanaing/aungzayyanaing/output/github-snake.svg" /></picture>
 
 ## 🔗 Connect
 
