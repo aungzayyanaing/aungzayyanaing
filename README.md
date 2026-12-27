@@ -43,6 +43,7 @@ Clean, simple, and explained step by step in every folder.
 - 📋 [Laravel Task Board](https://github.com/aungzayyanaing/laravel-task-board) — Laravel 13 task board with To do, Doing and Done columns (SQLite)
 
 - 🐍 [Snake Game](https://github.com/aungzayyanaing/snake-game) — classic Snake Apple game in Python + tkinter, one file with pause, speed-up and a saved best score
+- ✊ [Rock Paper Scissors](https://github.com/aungzayyanaing/rock-paper-scissors) — 5-round game against the computer in plain HTML, CSS and JavaScript
 
 ## 📊 GitHub Stats
 
