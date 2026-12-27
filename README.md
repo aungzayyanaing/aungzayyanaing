@@ -48,6 +48,7 @@ Clean, simple, and explained step by step in every folder.
 
 - 📓 [Daily Log](https://github.com/aungzayyanaing/daily-log) — plain Markdown daily log, updated automatically by a GitHub Actions workflow
 - 🛒 [Thomas Digital Shop](https://github.com/aungzayyanaing/Thomas-Digital-Shop) — Digital Product Myanmar's shop for digital subscriptions, AI tools and software in Myanmar
+- 🛒 [Thomas Digital Shop — Resellers Website](https://github.com/aungzayyanaing/Thomas-Digital-Shop-Resellers-Website) — reseller website for Thomas Digital Shop — Digital Product Myanmar's digital subscriptions and AI tools shop, for resellers
 
 ## 📊 GitHub Stats
 
