@@ -40,6 +40,7 @@ Clean, simple, and explained step by step in every folder.
 - 🤖 [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) — start a Telegram bot fast
 - 🐙 [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) — terminal AI assistant
 - 🛍️ [Seller OS](https://github.com/aungzayyanaing/seller-os) — tools for online sellers
+- 📋 [Laravel Task Board](https://github.com/aungzayyanaing/laravel-task-board) — Laravel 13 task board with To do, Doing and Done columns (SQLite)
 
 ## 📊 GitHub Stats
 
