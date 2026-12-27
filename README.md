@@ -45,6 +45,8 @@ Clean, simple, and explained step by step in every folder.
 - 🐍 [Snake Game](https://github.com/aungzayyanaing/snake-game) — classic Snake Apple game in Python + tkinter, one file with pause, speed-up and a saved best score
 - ✊ [Rock Paper Scissors](https://github.com/aungzayyanaing/rock-paper-scissors) — 5-round game against the computer in plain HTML, CSS and JavaScript
 
+- 📓 [Daily Log](https://github.com/aungzayyanaing/daily-log) — plain Markdown daily log, updated automatically by a GitHub Actions workflow
+
 ## 📊 GitHub Stats
 
 <p>
