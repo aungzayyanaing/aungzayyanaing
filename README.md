@@ -40,7 +40,7 @@ Clean, simple, and explained step by step in every folder.
 - 💱 [KyatScope](https://github.com/aungzayyanaing/kyatscope) — MMK exchange rates for 100 currencies — market and bank rates, converter and charts
 - 🤖 [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) — start a Telegram bot fast
 - 🐙 [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) — terminal AI assistant
-- 🛍️ [Seller OS](https://github.com/aungzayyanaing/seller-os) — tools for online sellers
+- 🛍️ [Seller OS](https://github.com/aungzayyanaing/seller-os) — free offline-first business manager for small sellers — products, orders, customers, expenses and profit analytics, in Burmese and English
 - 📋 [Laravel Task Board](https://github.com/aungzayyanaing/laravel-task-board) — Laravel 13 task board with To do, Doing and Done columns (SQLite)
 
 - 🐍 [Snake Game](https://github.com/aungzayyanaing/snake-game) — classic Snake Apple game in Python + tkinter, one file with pause, speed-up and a saved best score
