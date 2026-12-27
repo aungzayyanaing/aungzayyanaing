@@ -33,6 +33,7 @@ Clean, simple, and explained step by step in every folder.
 | 🤖 **MinNwe AI** | My own AI SaaS platform with Gemini tools on coin plans |
 | 📚 **The Quiet Zone Library** | A free book library — 13,848 books, growing toward 100,000 |
 | 🎓 **Courses & Knowledge** | LinkedIn course (30 modules, 222 lessons) + daily business knowledge |
+| 🎯 **[Focus Teenagers Academy](https://focus-teenager-academy.vercel.app/)** | Premium courses for teens on money, leadership, branding, side hustles & entrepreneurship (since 2025) |
 
 ## 📂 More Projects
 
