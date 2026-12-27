@@ -36,7 +36,7 @@ Clean, simple, and explained step by step in every folder.
 
 ## 📂 More Projects
 
-- 💱 [KyatScope](https://github.com/aungzayyanaing/kyatscope) — live USD/MMK exchange rates
+- 💱 [KyatScope](https://github.com/aungzayyanaing/kyatscope) — MMK exchange rates for 100 currencies — market and bank rates, converter and charts
 - 🤖 [telegram-bot-starter](https://github.com/aungzayyanaing/telegram-bot-starter) — start a Telegram bot fast
 - 🐙 [Red Octopus AI](https://github.com/aungzayyanaing/red-octopus-ai) — terminal AI assistant
 - 🛍️ [Seller OS](https://github.com/aungzayyanaing/seller-os) — tools for online sellers
