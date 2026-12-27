@@ -47,6 +47,7 @@ Clean, simple, and explained step by step in every folder.
 - ✊ [Rock Paper Scissors](https://github.com/aungzayyanaing/rock-paper-scissors) — 5-round game against the computer in plain HTML, CSS and JavaScript
 
 - 📓 [Daily Log](https://github.com/aungzayyanaing/daily-log) — plain Markdown daily log, updated automatically by a GitHub Actions workflow
+- 🛒 [Thomas Digital Shop](https://github.com/aungzayyanaing/Thomas-Digital-Shop) — Digital Product Myanmar's shop for digital subscriptions, AI tools and software in Myanmar
 
 ## 📊 GitHub Stats
 
